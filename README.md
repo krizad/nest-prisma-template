@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/krizad-templates](https://github.com/krizad/krizad-templates) (`templates/nest-prisma`). Please use the new repository for updates and issues.
+
 # NestJS + Prisma Boilerplate 🚀
 
 Production-ready NestJS and Prisma boilerplate template following **Clean Architecture** and **Domain-Driven Design (DDD)** principles.
